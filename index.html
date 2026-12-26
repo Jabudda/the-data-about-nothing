@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-profile="analytical">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>%SITE_NAME%</title>
+    <meta name="description" content="An interactive guide to presenting data well: 31 visualization components, a chart comparison lab, chart crimes and five fictional businesses. All data is synthetic." />
+    <meta name="theme-color" content="#202329" />
+    <meta name="color-scheme" content="dark light" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon.png" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Data About Nothing" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="%SITE_NAME%" />
+    <meta property="og:title" content="%SITE_NAME%" />
+    <meta property="og:description" content="%SITE_TAGLINE% An unofficial educational project built on synthetic data." />
+    <meta property="og:url" content="%SITE_URL%" />
+    <meta property="og:image" content="%SITE_URL%branding/social-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A coffee cup containing a bar chart, beside the words The Data About Nothing." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="%SITE_NAME%" />
+    <meta name="twitter:description" content="%SITE_TAGLINE%" />
+    <meta name="twitter:image" content="%SITE_URL%branding/social-card.png" />
+    <script>
+      // Apply the saved theme and presentation profile before the first paint.
+      try {
+        var saved = JSON.parse(localStorage.getItem('tdan.settings.v1') || '{}');
+        if (saved.theme === 'light' || saved.theme === 'dark') document.documentElement.dataset.theme = saved.theme;
+        if (saved.profile) document.documentElement.dataset.profile = saved.profile;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="font-family: system-ui, sans-serif; padding: 2rem; color: #f3eee2; background: #15181d">
+        The Data About Nothing is an interactive site and needs JavaScript. The Python examples, datasets and
+        Excel guide are also available in the project repository.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

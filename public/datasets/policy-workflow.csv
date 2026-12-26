@@ -1,0 +1,10 @@
+Step,Type,Seconds
+Read the Ordering Policy,Policy step,60
+Acknowledge the Policy Policy,Policy step,25
+Join the size-specific queue,Policy step,110
+Declare cup size in writing,Policy step,35
+Place order,Value-adding,25
+Recite the order back,Policy step,25
+Pay,Value-adding,20
+Stand on the designated waiting tile,Policy step,177
+Receive coffee,Value-adding,15

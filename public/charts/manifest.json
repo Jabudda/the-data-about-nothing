@@ -1,0 +1,181 @@
+{
+ "foundations": [
+  "charts/foundation-bar.pdf",
+  "charts/foundation-bar.png",
+  "charts/foundation-bar.svg",
+  "charts/foundation-box.pdf",
+  "charts/foundation-box.png",
+  "charts/foundation-box.svg",
+  "charts/foundation-histogram.pdf",
+  "charts/foundation-histogram.png",
+  "charts/foundation-histogram.svg",
+  "charts/foundation-line.pdf",
+  "charts/foundation-line.png",
+  "charts/foundation-line.svg",
+  "charts/foundation-scatter.pdf",
+  "charts/foundation-scatter.png",
+  "charts/foundation-scatter.svg",
+  "charts/foundation-waterfall.pdf",
+  "charts/foundation-waterfall.png",
+  "charts/foundation-waterfall.svg"
+ ],
+ "vis-001": [
+  "charts/vis-001.pdf",
+  "charts/vis-001.png",
+  "charts/vis-001.svg"
+ ],
+ "vis-002": [
+  "charts/vis-002.pdf",
+  "charts/vis-002.png",
+  "charts/vis-002.svg"
+ ],
+ "vis-003": [
+  "charts/vis-003.pdf",
+  "charts/vis-003.png",
+  "charts/vis-003.svg"
+ ],
+ "vis-004": [
+  "charts/vis-004.pdf",
+  "charts/vis-004.png",
+  "charts/vis-004.svg"
+ ],
+ "vis-005": [
+  "charts/vis-005.pdf",
+  "charts/vis-005.png",
+  "charts/vis-005.svg"
+ ],
+ "vis-006": [
+  "charts/vis-006.pdf",
+  "charts/vis-006.png",
+  "charts/vis-006.svg"
+ ],
+ "vis-007": [
+  "charts/vis-007.pdf",
+  "charts/vis-007.png",
+  "charts/vis-007.svg"
+ ],
+ "vis-008": [
+  "charts/vis-008.pdf",
+  "charts/vis-008.png",
+  "charts/vis-008.svg"
+ ],
+ "vis-009": [
+  "charts/vis-009.pdf",
+  "charts/vis-009.png",
+  "charts/vis-009.svg"
+ ],
+ "vis-010": [
+  "charts/vis-010.pdf",
+  "charts/vis-010.png",
+  "charts/vis-010.svg"
+ ],
+ "vis-011": [
+  "charts/vis-011.pdf",
+  "charts/vis-011.png",
+  "charts/vis-011.svg"
+ ],
+ "vis-012": [
+  "charts/vis-012.pdf",
+  "charts/vis-012.png",
+  "charts/vis-012.svg"
+ ],
+ "vis-013": [
+  "charts/vis-013.pdf",
+  "charts/vis-013.png",
+  "charts/vis-013.svg"
+ ],
+ "vis-014": [
+  "charts/vis-014.pdf",
+  "charts/vis-014.png",
+  "charts/vis-014.svg"
+ ],
+ "vis-015": [
+  "charts/vis-015.gif",
+  "charts/vis-015.pdf",
+  "charts/vis-015.png",
+  "charts/vis-015.svg"
+ ],
+ "vis-016": [
+  "charts/vis-016.gif",
+  "charts/vis-016.pdf",
+  "charts/vis-016.png",
+  "charts/vis-016.svg"
+ ],
+ "vis-017": [
+  "charts/vis-017.pdf",
+  "charts/vis-017.png",
+  "charts/vis-017.svg"
+ ],
+ "vis-018": [
+  "charts/vis-018.pdf",
+  "charts/vis-018.png",
+  "charts/vis-018.svg"
+ ],
+ "vis-019": [
+  "charts/vis-019.pdf",
+  "charts/vis-019.png",
+  "charts/vis-019.svg"
+ ],
+ "vis-020": [
+  "charts/vis-020.pdf",
+  "charts/vis-020.png",
+  "charts/vis-020.svg"
+ ],
+ "vis-021": [
+  "charts/vis-021.pdf",
+  "charts/vis-021.png",
+  "charts/vis-021.svg"
+ ],
+ "vis-022": [
+  "charts/vis-022.pdf",
+  "charts/vis-022.png",
+  "charts/vis-022.svg"
+ ],
+ "vis-023": [
+  "charts/vis-023-before.svg",
+  "charts/vis-023.pdf",
+  "charts/vis-023.png",
+  "charts/vis-023.svg"
+ ],
+ "vis-024": [
+  "charts/vis-024.pdf",
+  "charts/vis-024.png",
+  "charts/vis-024.svg"
+ ],
+ "vis-025": [
+  "charts/vis-025.pdf",
+  "charts/vis-025.png",
+  "charts/vis-025.svg"
+ ],
+ "vis-026": [
+  "charts/vis-026.pdf",
+  "charts/vis-026.png",
+  "charts/vis-026.svg"
+ ],
+ "vis-027": [
+  "charts/vis-027.pdf",
+  "charts/vis-027.png",
+  "charts/vis-027.svg"
+ ],
+ "vis-028": [
+  "charts/vis-028.pdf",
+  "charts/vis-028.png",
+  "charts/vis-028.svg"
+ ],
+ "vis-029": [
+  "charts/vis-029.pdf",
+  "charts/vis-029.png",
+  "charts/vis-029.svg"
+ ],
+ "vis-030": [
+  "charts/vis-030.pdf",
+  "charts/vis-030.png",
+  "charts/vis-030.svg"
+ ],
+ "vis-031": [
+  "charts/vis-031-statuses.png",
+  "charts/vis-031.pdf",
+  "charts/vis-031.png",
+  "charts/vis-031.svg"
+ ]
+}

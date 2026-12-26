@@ -1,0 +1,13 @@
+Project,Complexity (1-10),Est. annual value ($K),Cost ($K),Risk,Status,Usefulness (1-10),Schedule slip (months)
+Self-adjusting coffee cup holder,3,12,45,Low,Launched,4,1
+Automated meeting scheduling platform,6,85,120,Medium,In progress,7,3
+AI-powered complaint classifier,7,140,160,Medium,In progress,8,2
+Inventory-counting automation,5,110,90,Low,Launched,9,0
+Automated reminder system for reminders,4,8,60,Low,Launched,2,0
+Meeting-length forecasting engine,8,30,210,High,Proposed,3,6
+Blockchain suggestion box,9,5,260,High,Shelved,1,9
+Voice-activated stapler,6,3,95,Medium,Shelved,1,5
+Self-auditing expense report,7,95,130,High,Proposed,7,0
+Umbrella-availability dashboard,2,6,15,Low,Launched,3,0
+Predictive snack restocking,4,40,35,Low,In progress,6,1
+Holographic org chart,10,10,320,High,Proposed,2,8

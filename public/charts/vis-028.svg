@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="619.2pt" height="388.8pt" viewBox="0 0 619.2 388.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>The Data About Nothing VIS-028 (synthetic data)</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The Data About Nothing VIS-028 (synthetic data)</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 388.8 
+L 619.2 388.8 
+L 619.2 0 
+L 0 0 
+z
+" style="fill: #1d2128"/>
+  </g>
+  <g id="axes_1">
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_2">
+    <path d="M 324.570339 349.758657 
+C 358.225705 345.936012 389.171022 329.364134 411.006707 303.470135 
+C 432.842391 277.576136 443.951765 244.277167 442.037375 210.459549 
+C 440.122992 176.641931 425.326602 144.809471 400.708115 121.545197 
+C 376.089628 98.280923 343.471758 85.307294 309.599994 85.307294 
+L 309.599997 146.326024 
+C 327.890749 146.326024 345.504399 153.331783 358.798382 165.894491 
+C 372.092365 178.457199 380.082416 195.646728 381.116182 213.908241 
+C 382.149953 232.169755 376.150891 250.151198 364.359622 264.133958 
+C 352.568352 278.116717 335.857881 287.065531 317.683983 289.12976 
+z
+" style="fill: #1ab062; stroke: #1d2128; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 183.967966 260.529685 
+C 193.689144 289.216686 212.948741 313.726466 238.522898 329.956317 
+C 264.097054 346.186167 294.474487 353.177002 324.570339 349.758657 
+L 317.683983 289.12976 
+C 301.432223 290.975666 285.028409 287.200615 271.218365 278.436496 
+C 257.40832 269.672377 247.008138 256.437095 241.758701 240.946115 
+z
+" style="fill: #4c94e6; stroke: #1d2128; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 214.340985 125.644269 
+C 197.367281 143.159767 185.548851 165.022049 180.190831 188.816811 
+C 174.832811 212.611573 176.13998 237.429433 183.967966 260.529685 
+L 241.758701 240.946115 
+C 237.531589 228.471979 236.825718 215.070334 239.719049 202.221163 
+C 242.612379 189.371991 248.994332 177.566359 258.160132 168.10799 
+z
+" style="fill: #c58f16; stroke: #1d2128; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 278.228561 89.070324 
+C 266.128931 92.015424 254.504048 96.649752 243.696775 102.836636 
+C 232.889502 109.023521 223.007117 116.70152 214.340985 125.644269 
+L 258.160132 168.10799 
+C 262.839843 163.278905 268.176331 159.132786 274.012258 155.791868 
+C 279.848186 152.450951 286.125623 149.948414 292.659423 148.35806 
+z
+" style="fill: #e2558f; stroke: #1d2128; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 309.600002 85.307294 
+C 304.319852 85.307294 299.044409 85.622559 293.80184 86.251412 
+C 288.559271 86.880265 283.358923 87.821576 278.228561 89.070324 
+L 292.659423 148.35806 
+C 295.429818 147.683736 298.238006 147.175428 301.068994 146.835847 
+C 303.899981 146.496266 306.74872 146.326024 309.600001 146.326024 
+z
+" style="fill: #9a84ee; stroke: #1d2128; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffffff; font: 700 9.5px 'DejaVu Sans'" transform="translate(393.247719 209.125417)">48,200</text>
+    <text style="fill: #ffffff; font: 700 9.5px 'DejaVu Sans'" transform="translate(395.097992 220.48519)">48.2%</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #f3eee2; font: 10.5px 'DejaVu Sans'; text-anchor: start" x="455.281116" y="212.60718" transform="rotate(-0 455.281116 212.60718)">Mobile app</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffffff; font: 700 9.5px 'DejaVu Sans'" transform="translate(236.541573 301.137925)">21,600</text>
+    <text style="fill: #ffffff; font: 700 9.5px 'DejaVu Sans'" transform="translate(238.391846 312.497699)">21.6%</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #f3eee2; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="231.415193" y="344.053621" transform="rotate(-0 231.415193 344.053621)">Branch</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #ffffff; font: 700 9.5px 'DejaVu Sans'" transform="translate(191.625877 192.460511)">17,450</text>
+    <text style="fill: #ffffff; font: 700 9.5px 'DejaVu Sans'" transform="translate(193.47615 203.820284)">17.4%</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #f3eee2; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="167.249913" y="188.800171" transform="rotate(-0 167.249913 188.800171)">ATM</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #ffffff; font: 700 9.5px 'DejaVu Sans'" transform="translate(243.830435 126.255757)">8,950</text>
+    <text style="fill: #ffffff; font: 700 9.5px 'DejaVu Sans'" transform="translate(245.680709 137.615531)">8.9%</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #f3eee2; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="237.106481" y="94.221952" transform="rotate(-0 237.106481 94.221952)">Phone</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 260.621135 60.112947 
+Q 277.369469 74.499232 294.117803 88.885517 
+" style="fill: none; stroke: #a7adb8; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="fill: #f3eee2; font: 9.5px 'DejaVu Sans'" transform="translate(236.287201 35.36735)">Mail</text>
+    <text style="fill: #f3eee2; font: 9.5px 'DejaVu Sans'" transform="translate(228.387357 46.727123)">3,800</text>
+    <text style="fill: #f3eee2; font: 9.5px 'DejaVu Sans'" transform="translate(231.449623 58.086897)">3.8%</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #f3eee2; font: 700 20px 'DejaVu Sans'; text-anchor: middle" x="309.6" y="214.189997" transform="rotate(-0 309.6 214.189997)">100,000</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #a7adb8; font: 9.5px 'DejaVu Sans'; text-anchor: middle" x="309.6" y="241.802018" transform="rotate(-0 309.6 241.802018)">transactions</text>
+   </g>
+  </g>
+  <g id="text_12">
+   <text style="fill: #f3eee2; font: 700 12.5px 'DejaVu Sans'; text-anchor: start" x="18.576" y="17.274047" transform="rotate(-0 18.576 17.274047)">Count on the first line, share on the second</text>
+  </g>
+  <g id="text_13">
+   <text style="fill: #a7adb8; opacity: 0.9; font: 7px 'DejaVu Sans'; text-anchor: end" x="616.104" y="384.233819" transform="rotate(-0 616.104 384.233819)">VIS-028 · Synthetic data · The Data About Nothing</text>
+  </g>
+ </g>
+</svg>

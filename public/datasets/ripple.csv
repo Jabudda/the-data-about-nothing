@@ -1,0 +1,9 @@
+Parameter,Value,Stands for
+Upper arm length,1.0,The decision
+Lower arm length,1.0,Everything downstream
+Upper mass,1.0,The team that decided
+Lower mass,1.0,The teams that live with it
+Upper start angle (degrees),120,How bold the decision was
+Lower start angle (degrees),-10,How ready everyone else was
+Time step (seconds),0.02,Simulation resolution
+Duration (seconds),12,Length of the illustration

@@ -1,0 +1,204 @@
+{
+  "items": [
+    {
+      "id": "coffee-feud", "title": "The Coffee Feud", "orgs": ["latte-larry", "mocha-joe"],
+      "visualization": "Grouped and gradient bars", "chart": "coffee-feud", "dataset": "coffee_feud", "related": ["VIS-002", "VIS-008"],
+      "lesson": "The best performer depends on the KPI.",
+      "story": "Latté Larry claims superior customer satisfaction. Mocha Joe claims faster service. Both are right, and both have put it on a sign.",
+      "question": "Which shop performs better?",
+      "reveal": "Latté Larry leads on satisfaction by three points and on order accuracy. Mocha Joe serves a cup in half the time and brings more customers back. Move the priority sliders and the winner changes.",
+      "action": "Agree which KPIs matter, and how much, before comparing anyone. Then report the scorecard, not a single winner.",
+      "joke": "Each shop has commissioned a study proving it won. Both studies have a sample size of one owner."
+    },
+    {
+      "id": "rules-nobody-read", "title": "The Rules Nobody Read", "orgs": ["latte-larry"],
+      "visualization": "Likert-scale survey", "chart": "likert", "dataset": "survey", "related": ["VIS-003"],
+      "lesson": "Analyze customer sentiment.",
+      "story": "Latté Larry surveyed customers about the new policies. The survey has its own policy, which respondents were asked to agree to first.",
+      "question": "How do customers feel about the experience, statement by statement?",
+      "reveal": "Customers like the staff (58% favorable) and the visit overall (68%), but 72% say the wait is not reasonable. Two statements split the room: large groups strongly agree and strongly disagree, and an average would hide that completely.",
+      "action": "Fix the wait first. For the polarizing rules, find out who loves them and who hates them before changing anything.",
+      "joke": "The most popular free-text response was a request to shorten the survey."
+    },
+    {
+      "id": "great-coffee-rush", "title": "The Great Coffee Rush", "orgs": ["mocha-joe"],
+      "visualization": "Annotated heatmap", "chart": "heatmap", "dataset": "coffee_rush", "related": ["VIS-005", "VIS-013", "VIS-015", "VIS-014"],
+      "lesson": "Identify peak demand.",
+      "story": "Mocha Joe is certain the shop is always slammed. The order log suggests it is slammed for about two hours and peaceful for the rest.",
+      "question": "When does demand peak, and when should the extra barista be scheduled?",
+      "reveal": "Weekday demand peaks between 7 and 8 in the morning, with Friday the heaviest day. By June a second peak has formed around 3 in the afternoon. Weekends peak later and lower.",
+      "action": "Schedule the extra barista 7 to 9 on weekdays, add afternoon cover from May, and stop overstaffing Sunday mornings.",
+      "joke": "Staffing is currently decided by how busy it felt the last time Joe looked up."
+    },
+    {
+      "id": "battle-of-the-baristas", "title": "The Battle of the Baristas", "orgs": ["latte-larry", "mocha-joe"],
+      "visualization": "Performance matrix", "chart": "matrix", "dataset": "baristas", "related": ["VIS-005", "VIS-022"],
+      "lesson": "Compare multiple performance dimensions.",
+      "story": "Both shops have nominated their best barista. Neither shop can agree with itself on who that is.",
+      "question": "Who is the best barista?",
+      "reveal": "Tobias is the fastest and has the highest remake rate. Odette is the most accurate and the slowest. Gus sells the most extras. No one leads on every measure, so the answer depends on what the shop needs.",
+      "action": "Score people against the role, not against one number. Pair speed with accuracy on the same view so one cannot be bought with the other.",
+      "joke": "The trophy has been ordered. The engraving is on hold pending a definition of best."
+    },
+    {
+      "id": "secret-cost-of-free-refills", "title": "The Secret Cost of Free Refills", "orgs": ["mocha-joe"],
+      "visualization": "Cost breakdown chart", "chart": "cost-breakdown", "dataset": "refills", "related": ["VIS-029", "VIS-028"],
+      "lesson": "Understand hidden costs.",
+      "story": "Mocha Joe introduced free refills to win back customers. The refills are free in the sense that nobody has added them up.",
+      "question": "What does a free refill really cost, and which part of the cost is largest?",
+      "reveal": "Free refills cost $5,690 a month, about 60 cents each. The largest component is not coffee. It is labor: the time spent pouring.",
+      "action": "Before cutting the promotion, test a self-serve refill station. It removes the largest cost and keeps the offer.",
+      "joke": "The promotion's budget line reads: $0.00, because they're free."
+    },
+    {
+      "id": "complaint-about-the-complaint", "title": "The Complaint About the Complaint", "orgs": ["chemical-bank"],
+      "visualization": "Connected drill-down", "chart": "drilldown", "dataset": "complaints", "related": ["VIS-027", "VIS-028"],
+      "lesson": "Identify contributing categories.",
+      "story": "Chemical Bank handled 10,000 service requests. 1,500 became exceptions, including several complaints about how complaints are handled.",
+      "question": "What is driving the exceptions?",
+      "reveal": "Data issues are 40% of exceptions, which sounds alarming. They are 6% of all requests, which sounds manageable. Both numbers are correct. They answer different questions.",
+      "action": "Always state the denominator. Fix data issues first because they are the largest exception cause, and report progress against both bases.",
+      "joke": "To file a complaint about the complaint process, please use the complaint process."
+    },
+    {
+      "id": "customer-service-black-hole", "title": "The Customer Service Black Hole", "orgs": ["chemical-bank"],
+      "visualization": "Histogram", "chart": "histogram", "dataset": "wait_times", "related": ["VIS-017", "VIS-010"],
+      "lesson": "Analyze the distribution of wait times.",
+      "story": "Chemical Bank reports an average hold time of about six minutes. Customers describe an experience that is either instant or geological.",
+      "question": "What does a typical customer wait, and how many fall into the black hole?",
+      "reveal": "Half of all contacts wait under 2.6 minutes. The 6.3 minute average is dragged up by roughly one contact in ten that waits more than 15 minutes. The average describes almost nobody.",
+      "action": "Report the median and the share waiting over 15 minutes. Then go and find out what the long waits have in common.",
+      "joke": "Your call is important to us. It has been important to us for forty-one minutes."
+    },
+    {
+      "id": "pending-transaction", "title": "The Pending Transaction", "orgs": ["chemical-bank"],
+      "visualization": "Timeline", "chart": "timeline", "dataset": "pending_transaction", "related": ["VIS-011", "VIS-009"],
+      "lesson": "Identify processing bottlenecks.",
+      "story": "A customer sent a transfer on Monday morning. It posted on Thursday. Chemical Bank describes this as same-week service.",
+      "question": "Where did the 68 hours go?",
+      "reveal": "People and systems worked on the transfer for 2 hours in total. It waited in queues for the other 66. The bottleneck is not slow work. It is the time between the work.",
+      "action": "Attack the three queues: review backlog, second signature and the nightly batch. Speeding up the work itself would save minutes.",
+      "joke": "The transaction is pending. The definition of pending is also pending."
+    },
+    {
+      "id": "invisible-inventory", "title": "The Invisible Inventory", "orgs": ["vandelay-industries"],
+      "visualization": "Waterfall chart", "chart": "waterfall", "dataset": "inventory", "related": ["VIS-030", "VIS-024"],
+      "lesson": "Reconcile changes in inventory.",
+      "story": "Vandelay Industries began the period with 1,000 units and ended with 500. Sales explain some of that. The rest is described internally as a mystery.",
+      "question": "What accounts for the drop from 1,000 units to 500?",
+      "reveal": "Customer orders took 300 units and damage took 75. Another 125 units simply cannot be found: a quarter of the entire decline has no explanation.",
+      "action": "Investigate the 125 unexplained units before reordering. A cycle count by location is cheaper than replacing stock that keeps vanishing.",
+      "joke": "The units are not missing. They are in a location that has not been disclosed to the inventory system."
+    },
+    {
+      "id": "imports-vs-exports", "title": "Imports vs. Exports", "orgs": ["vandelay-industries"],
+      "visualization": "Stacked area chart", "chart": "stacked-area", "dataset": "trade", "related": ["VIS-026", "VIS-024"],
+      "lesson": "Examine changing business composition.",
+      "story": "Vandelay Industries is an importer-exporter. Asked which one it mostly is, leadership said yes.",
+      "question": "How has the makeup of revenue changed over the year?",
+      "reveal": "Total revenue grew from $500K to $672K a month. Imports fell from 62% of revenue to 28%. Exports overtook them in October, and unclassified revenue grew fivefold.",
+      "action": "Plan for an export-led business. And classify the unclassified revenue before it becomes the largest category.",
+      "joke": "The fastest-growing line of business is the one nobody can name."
+    },
+    {
+      "id": "forecast-nobody-questioned", "title": "The Forecast Nobody Questioned", "orgs": ["vandelay-industries"],
+      "visualization": "Actual vs. forecast line chart", "chart": "forecast", "dataset": "forecast", "related": ["VIS-017", "VIS-007"],
+      "lesson": "Evaluate forecast accuracy.",
+      "story": "In January someone forecast 8% growth every month. It looked excellent in the planning deck and was never opened again.",
+      "question": "How accurate was the forecast, and when should someone have noticed?",
+      "reveal": "The forecast was within 1% in January and 138% too high by December. The gap passed 20% in April. Actual sales never grew at all.",
+      "action": "Track forecast error monthly, set a tolerance such as 15%, and reforecast when it is breached. A forecast is a hypothesis, not a commitment.",
+      "joke": "The forecast remains on track. It is the sales that have fallen behind."
+    },
+    {
+      "id": "invention-nobody-needed", "title": "The Invention Nobody Needed", "orgs": ["kra-america"],
+      "visualization": "Multivariate scatter plot", "chart": "multivariate", "dataset": "innovation_portfolio", "related": ["VIS-001", "VIS-025"],
+      "lesson": "Compare cost, usefulness and complexity.",
+      "story": "Kra-America is funding twelve projects. Several solve problems. Several others have problems.",
+      "question": "Which projects deserve the budget?",
+      "reveal": "The most valuable projects are of middling complexity and moderate cost. The three most complex projects are also among the least valuable and the most expensive.",
+      "action": "Fund the upper-left of the chart: high value, lower complexity. Stop the lower-right before the next demo day.",
+      "joke": "The automated reminder system for reminders is ahead of schedule and has sent itself a congratulatory reminder."
+    },
+    {
+      "id": "unnecessary-meeting-index", "title": "The Unnecessary Meeting Index", "orgs": ["kra-america"],
+      "visualization": "Scatter plot", "chart": "meeting-index", "dataset": "meeting_index", "related": ["VIS-025", "VIS-001"],
+      "lesson": "Explore relationships without assuming causation.",
+      "story": "A Kra-America analyst found that teams with more meetings deliver more work. A memo recommending more meetings is already in circulation.",
+      "question": "Do meetings cause output?",
+      "reveal": "Meeting hours and deliverables rise together across teams (r = 0.70). So does team size. Large teams hold more meetings and deliver more because they are large, and the link between meetings and output fades once size is accounted for.",
+      "action": "Before acting on a correlation, look for a third variable driving both. Compare like with like: teams of similar size.",
+      "joke": "The memo is being discussed in a meeting, which the memo counts as evidence."
+    },
+    {
+      "id": "meeting-to-reduce-meetings", "title": "A Meeting to Reduce Meetings", "orgs": ["kra-america"],
+      "visualization": "Trend line", "chart": "meetings", "dataset": "meetings", "related": ["VIS-023", "VIS-007"],
+      "lesson": "Distinguish activity from outcomes.",
+      "story": "Kra-America established a committee to reduce unnecessary meetings. The committee meets regularly to review its progress.",
+      "question": "Is the committee achieving its objective?",
+      "reveal": "Executive observation: the committee successfully increased meeting production by 300%, from 12 meetings in January to 48 in June. Unnecessary meetings eliminated: zero.",
+      "action": "Measure outcomes, not activity. A higher number of meetings does not establish that the committee achieved its objective. Chart the thing it was created to change.",
+      "joke": "A subcommittee has been formed to investigate the committee's calendar."
+    },
+    {
+      "id": "automation-that-created-more-work", "title": "The Automation That Created More Work", "orgs": ["kra-america"],
+      "visualization": "Before-and-after comparison", "chart": "before-after", "dataset": "automation", "related": ["VIS-006", "VIS-012"],
+      "lesson": "Measure net operational impact.",
+      "story": "Kra-America automated a team's data entry. The project closed as a success, with ten hours a week saved.",
+      "question": "Did the automation reduce the team's total workload?",
+      "reveal": "Data entry fell by 10 hours a week. Exception handling rose by 8 and maintaining the automation added 6. The team's total went from 27 hours to 30.",
+      "action": "Measure the whole workflow before and after, not only the step that was automated. Report the net change.",
+      "joke": "The automation works perfectly on every case except the ones that occur."
+    },
+    {
+      "id": "ripple-effect", "title": "The Ripple Effect of a Bad Decision", "orgs": ["kra-america"],
+      "visualization": "Animated systems interaction", "chart": "pendulum", "dataset": "ripple", "related": ["VIS-016"],
+      "lesson": "Explain downstream consequences.",
+      "story": "Someone at Kra-America made a bold decision upstream. Everyone downstream is about to find out.",
+      "question": "How do small upstream changes travel through connected processes?",
+      "reveal": "In a coupled system the second arm moves far more wildly than the first, and a tiny change at the start produces a very different path. The animation is a metaphor, not a forecast.",
+      "action": "Map who is downstream of a decision before making it, and build in a checkpoint where the swing can be damped.",
+      "joke": "The decision was described as low-risk by the only person it did not affect."
+    },
+    {
+      "id": "decline-of-the-loyalty-card", "title": "The Decline of the Loyalty Card", "orgs": ["mocha-joe"],
+      "visualization": "Line chart", "chart": "loyalty", "dataset": "loyalty", "related": ["VIS-007", "VIS-010"],
+      "lesson": "Identify retention trends.",
+      "story": "Mocha Joe raised the loyalty card from 8 stamps to 12 to save on free drinks. It has certainly reduced the number of free drinks.",
+      "question": "What happened to loyalty membership, and when did it start?",
+      "reveal": "Membership grew slowly to 1,310 in April, then fell every month after the May change, ending the year at 610. More than half the members left in eight months.",
+      "action": "Mark policy changes on the trend line. When a decline starts the month after a change, test reversing the change before blaming the customers.",
+      "joke": "The 12-stamp card has been very successful at preventing redemptions."
+    },
+    {
+      "id": "policy-policy", "title": "The Policy Policy", "orgs": ["latte-larry"],
+      "visualization": "Workflow diagram", "chart": "workflow", "dataset": "policy_workflow", "related": ["VIS-011"],
+      "lesson": "Identify unnecessary process complexity.",
+      "story": "Latté Larry requires customers to acknowledge the Policy Policy, which governs how the other policies are to be acknowledged.",
+      "question": "Which steps in ordering a coffee add value for the customer?",
+      "reveal": "Ordering a coffee takes nine steps and 8.2 minutes. Three steps add value and take one minute. The other six are policy steps and take seven.",
+      "action": "Draw the process, mark each step as value-adding or not, and remove or combine the rest. Start with the waiting tile.",
+      "joke": "A policy on the appropriate number of policies is in draft and awaiting its own approval policy."
+    },
+    {
+      "id": "annual-review-of-nothing", "title": "The Annual Review of Nothing", "orgs": ["latte-larry", "mocha-joe", "chemical-bank", "vandelay-industries", "kra-america"],
+      "visualization": "Interactive report navigator", "chart": "navigator", "dataset": "annual_review", "related": ["VIS-018", "VIS-019"],
+      "lesson": "Explore reporting periods.",
+      "story": "All five organizations have submitted their annual reviews. Each is confident it had a year.",
+      "question": "How did each organization change from quarter to quarter?",
+      "reveal": "Stepping through periods shows what a year-end summary hides: when a trend started, and which quarter's decision came just before it.",
+      "action": "Give readers previous and next controls and keep the scales fixed between periods, so differences come from the data and not from the axis.",
+      "joke": "The review concludes that further review is needed."
+    },
+    {
+      "id": "extremely-confidential-coffee-report", "title": "The Extremely Confidential Coffee Report", "orgs": ["latte-larry", "mocha-joe", "chemical-bank", "vandelay-industries", "kra-america"],
+      "visualization": "Watermarked report", "chart": "watermark", "dataset": "confidential_report", "related": ["VIS-031"],
+      "lesson": "Demonstrate report governance.",
+      "story": "A report on how much coffee each organization drinks has been classified at the highest level, for reasons that are also classified.",
+      "question": "How should a report show its status so nobody mistakes a draft for a decision?",
+      "reveal": "A watermark tells every reader, on every page and in every screenshot, whether they are looking at a draft, an approved figure or sample data.",
+      "action": "Stamp the status on the figure itself. But a watermark is a label, not a lock: it does not replace permissions, validation or approval controls.",
+      "joke": "The report is so confidential that its author has not been cleared to read it."
+    }
+  ]
+}

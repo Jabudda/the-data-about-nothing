@@ -1,0 +1,6 @@
+Transaction,Units,Type
+Starting inventory,1000,Total
+Customer orders,-300,Change
+Damaged inventory,-75,Change
+Unexplained disappearance,-125,Change
+Remaining inventory,500,Total

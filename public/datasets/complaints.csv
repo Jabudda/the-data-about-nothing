@@ -1,0 +1,7 @@
+Level,Category,Requests,Share of all requests (%),Share of exceptions (%)
+All requests,Resolved,8500,85.0,
+All requests,Exceptions,1500,15.0,100.0
+Exceptions,Data issues,600,6.0,40.0
+Exceptions,Staffing,450,4.5,30.0
+Exceptions,Process delays,300,3.0,20.0
+Exceptions,Other,150,1.5,10.0

@@ -1,0 +1,9 @@
+# Pinned versions used to render the reference visualizations and the workbook.
+# Tested with Python 3.9 and 3.12.
+matplotlib==3.9.4
+numpy==2.0.2
+pandas==2.3.3
+pillow==11.3.0
+XlsxWriter==3.3.7
+# Only needed to run tests/test_python.py (it reads the generated workbook back).
+openpyxl==3.1.5

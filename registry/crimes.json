@@ -1,0 +1,157 @@
+{
+  "intro": "Every chart below is built from the site's synthetic data and commits one offense against honest presentation. Find it.",
+  "achievements": [
+    {"id": "junior", "title": "Junior Chart Detective", "solved": 1, "description": "Solve your first chart crime."},
+    {"id": "axis", "title": "Certified Axis Inspector", "solved": 4, "description": "Solve four chart crimes."},
+    {"id": "percent", "title": "Percentage Police", "solved": 7, "description": "Solve seven chart crimes."},
+    {"id": "master", "title": "Master of Misleading Metrics", "solved": 10, "description": "Solve ten chart crimes."},
+    {"id": "senior", "title": "Senior Analyst About Nothing", "solved": 13, "description": "Solve all thirteen chart crimes."}
+  ],
+  "items": [
+    {
+      "id": "coffee-conspiracy", "title": "The Coffee Conspiracy", "crime": "Truncated axis", "org": "latte-larry",
+      "claim": "Latté Larry crushes Mocha Joe on customer satisfaction",
+      "misleading": "A bar chart of customer satisfaction (Latté Larry 94%, Mocha Joe 91%) whose vertical axis begins at 90%.",
+      "question": "What is misleading about this visualization?",
+      "options": ["The colors are inappropriate.", "The vertical axis starts at 90% instead of zero.", "Mocha Joe needs better coffee."],
+      "answer": 1,
+      "explanation": "A bar's length is its value, so bars must start at zero. Starting at 90% leaves Latté Larry with a bar four times as tall as Mocha Joe's when the scores are 94% and 91%.",
+      "corrected": "The same two bars on a zero-based percentage scale, with the values labeled.",
+      "takeaway": "The actual difference is three percentage points. On an honest scale the two shops look as close as they are."
+    },
+    {
+      "id": "three-d-slice", "title": "The Slice in Front", "crime": "Distorted 3D chart", "org": "vandelay-industries",
+      "claim": "Imports remain the heart of the business",
+      "misleading": "A tilted 3D pie of December revenue with the Imports slice turned to the front and given visible depth.",
+      "question": "Why does Imports look like the largest part of revenue?",
+      "options": ["The tilt and depth enlarge whatever is at the front.", "Pie charts cannot show revenue.", "The slices are in the wrong alphabetical order."],
+      "answer": 0,
+      "explanation": "Tilting a pie stretches the front slices and squashes the back ones, and the extruded edge adds area to the front only. Imports are 28% of revenue; Exports, at the back, are 38%.",
+      "corrected": "A flat, sorted horizontal bar chart of the same four values with percentage labels.",
+      "takeaway": "Depth is not data. If a chart has a third dimension, ask which variable it represents. Here, none."
+    },
+    {
+      "id": "dual-axis-destiny", "title": "Dual-Axis Destiny", "crime": "Confusing dual axes", "org": "mocha-joe",
+      "claim": "July: the month price increases overtook revenue",
+      "misleading": "Monthly revenue on the left axis and average price per cup on the right axis, scaled so the two lines cross dramatically in mid-year.",
+      "question": "What is wrong with reading meaning into where the lines cross?",
+      "options": ["Revenue should always be drawn in green.", "Line charts cannot show prices.", "The lines use different scales, so the crossing point is arbitrary."],
+      "answer": 2,
+      "explanation": "Each line has its own axis, and the chart maker chose both ranges. Stretch either axis and the lines cross in a different month, or never. The crossing is a property of the axes, not of the business.",
+      "corrected": "Both series indexed to January = 100 on a single axis: revenue ends at 82, price at 115.",
+      "takeaway": "Two measures with different units need two charts or a common index. One axis per chart."
+    },
+    {
+      "id": "cherry-picked", "title": "The Four Good Months", "crime": "Cherry-picked reporting period", "org": "mocha-joe",
+      "claim": "Loyalty membership is growing steadily",
+      "misleading": "A line chart of active loyalty members for January to April only, rising from 1,240 to 1,310.",
+      "question": "What should make you suspicious of this chart?",
+      "options": ["It shows four months of a twelve-month year.", "The line is too thin to trust.", "Loyalty cannot be counted."],
+      "answer": 0,
+      "explanation": "The window ends just before the trend reverses. From May the series falls every month, to 610 by December. The four months shown are accurate and the story they tell is false.",
+      "corrected": "The full twelve months, with the originally reported window shaded.",
+      "takeaway": "Ask what happened before and after the window, and who chose where it starts and ends."
+    },
+    {
+      "id": "average-joe", "title": "An Average Experience", "crime": "Misleading average", "org": "chemical-bank",
+      "claim": "Average hold time is 6.3 minutes, inside our 7 minute target",
+      "misleading": "A single bar showing the 6.3 minute average hold time sitting comfortably below a 7 minute target line.",
+      "question": "What does the average hide?",
+      "options": ["Hold time should be reported in seconds.", "One contact in ten waits more than 15 minutes.", "The target line should be solid."],
+      "answer": 1,
+      "explanation": "Hold times are heavily skewed. Half of contacts wait under 2.6 minutes, while about 10% wait more than 15. The mean lands between the two groups and describes neither.",
+      "corrected": "A histogram of all 600 contacts with the median and the mean marked, and the share over 15 minutes stated.",
+      "takeaway": "For skewed data report the median and the tail. An average can meet target while a tenth of customers have a terrible experience."
+    },
+    {
+      "id": "missing-denominator", "title": "The App Is the Problem", "crime": "Missing denominator", "org": "chemical-bank",
+      "claim": "The mobile app generates the most complaints. Fix the app.",
+      "misleading": "A bar chart of complaint counts by channel, with the mobile app far ahead.",
+      "data": {"channels": ["Mobile app", "Branch", "Phone", "ATM", "Mail"], "complaints": [482, 324, 286, 140, 95], "transactions": [48200, 21600, 8950, 17450, 3800]},
+      "question": "What is missing from this comparison?",
+      "options": ["A third dimension.", "The number of transactions each channel handles.", "A pie chart."],
+      "answer": 1,
+      "explanation": "The app handles 48,200 transactions, more than five times the phone channel. Per 1,000 transactions the app has 10 complaints and the phone line has 32. The app has the most complaints because it has the most customers.",
+      "corrected": "Complaints per 1,000 transactions by channel, sorted, with the raw counts in the labels.",
+      "takeaway": "A count needs a denominator before it means anything. Compare rates, then use counts to size the fix."
+    },
+    {
+      "id": "causation", "title": "More Meetings, More Output", "crime": "Correlation presented as causation", "org": "kra-america",
+      "claim": "Every extra meeting hour adds deliverables. Schedule more meetings.",
+      "misleading": "A scatter plot of weekly meeting hours against deliverables per quarter for 36 teams, with a confident upward trend line and a recommendation.",
+      "question": "Why does the recommendation not follow from the chart?",
+      "options": ["Both measures rise with team size, so neither need cause the other.", "Scatter plots need at least 100 points.", "The trend line should be curved."],
+      "answer": 0,
+      "explanation": "Bigger teams hold more meetings and deliver more work. Team size drives both, which creates a correlation between them with no causal link. Within teams of similar size, the trend all but disappears.",
+      "corrected": "The same points grouped by team size, with a trend line inside each group.",
+      "takeaway": "Before acting on a correlation, look for a third variable behind both. A trend line describes; it does not explain."
+    },
+    {
+      "id": "wrong-chart", "title": "The Decline of Coffee", "crime": "Incorrect chart selection", "org": "all",
+      "claim": "Coffee consumption is in steep decline",
+      "misleading": "A line chart connecting cups per employee per day across five different companies, sorted from highest to lowest.",
+      "question": "What is wrong with using a line here?",
+      "options": ["Lines must always be dashed.", "Coffee cannot be measured in cups.", "A line implies a trend, but these are five separate companies in no time order."],
+      "answer": 2,
+      "explanation": "A line says the horizontal axis is ordered and that values in between exist. Companies are categories. The decline is created entirely by sorting them from high to low and joining the dots.",
+      "corrected": "A bar chart of the same five values.",
+      "takeaway": "Lines are for ordered data such as time. For separate categories, use bars."
+    },
+    {
+      "id": "inconsistent-scales", "title": "Weekends Are Just as Busy", "crime": "Inconsistent color scales", "org": "mocha-joe",
+      "claim": "Weekends are just as busy as weekdays",
+      "misleading": "Two heatmaps side by side, weekdays and weekends, each colored from its own minimum to its own maximum.",
+      "question": "Why do the two panels look equally intense?",
+      "options": ["Heatmaps cannot show weekends.", "Each panel has its own color scale, so the same color means different values.", "The cells should be circles."],
+      "answer": 1,
+      "explanation": "Each panel stretches its colors to its own range. In June the busiest weekend hour has 54 orders and the busiest weekday hour has 76, yet both are drawn in the darkest color.",
+      "corrected": "Both panels on one shared color scale with a single labeled color bar.",
+      "takeaway": "Charts meant to be compared must share a scale. Check the legend of each panel before comparing colors."
+    },
+    {
+      "id": "misleading-percent", "title": "Front Desk Emergency", "crime": "Misleading percentage", "org": "vandelay-industries",
+      "claim": "Front desk losses up 100%. Warehouses stable.",
+      "misleading": "A bar chart of the percentage increase in missing units by location, dominated by the front desk at +100%.",
+      "data": {"locations": ["Front desk", "Overflow lot", "The Annex", "Warehouse A", "Warehouse B"], "previous": [6, 400, 1202, 17864, 9608], "current": [12, 480, 1250, 18400, 9800]},
+      "question": "What does the 100% increase at the front desk represent?",
+      "options": ["A rise from 6 units to 12.", "Half of all missing inventory.", "A percentage that is mathematically impossible."],
+      "answer": 0,
+      "explanation": "Percentage change divides by the starting value, so a tiny base produces a huge percentage. The front desk lost 6 more units. Warehouse A, up 3%, lost 536 more.",
+      "corrected": "A bar chart of the change in units, with the percentage change in the labels.",
+      "takeaway": "Never read a percentage change without its base. Report the absolute change beside it."
+    },
+    {
+      "id": "too-many-variables", "title": "The Everything Chart", "crime": "Excessive visual variables", "org": "kra-america",
+      "claim": "Our portfolio at a glance",
+      "misleading": "A scatter plot of twelve projects using position, size, color, shape, rotation, outline style and transparency, each for a different variable.",
+      "question": "What stops this chart from working?",
+      "options": ["Scatter plots cannot use color.", "The axes are too long.", "It asks the reader to decode seven encodings at once."],
+      "answer": 2,
+      "explanation": "Each added channel is read less accurately than the last and the legend grows until it is longer than the chart. Past three or four encodings, readers stop decoding and start guessing.",
+      "corrected": "Value against complexity only, with the three projects worth discussing labeled.",
+      "takeaway": "Choose the two variables that answer the question. Add a third only if it changes the decision."
+    },
+    {
+      "id": "overlapping-annotations", "title": "Every Number Matters", "crime": "Overlapping annotations", "org": "vandelay-industries",
+      "claim": "A fully documented view of revenue",
+      "misleading": "A four-series line chart with a value label on every one of its 48 points and several callout boxes.",
+      "question": "What has gone wrong with the labeling?",
+      "options": ["Labels cover each other and the lines, so nothing can be read.", "Lines should never be labeled.", "It needs more labels."],
+      "answer": 0,
+      "explanation": "Forty-eight labels on four lines collide with each other and hide the data. When everything is annotated, nothing is emphasized, and the reader cannot find the number that matters.",
+      "corrected": "The same lines with each series named at its end and only the final values labeled.",
+      "takeaway": "Label selectively: the endpoint, the extreme, the exception. Let the axis and a table carry the rest."
+    },
+    {
+      "id": "decorative-distortion", "title": "A Bigger Cup", "crime": "Decorative elements that distort data", "org": "all",
+      "claim": "Kra-America drinks vastly more coffee than Vandelay",
+      "misleading": "Coffee cup pictures scaled in both height and width to show cups per employee per day.",
+      "question": "Why does the difference look bigger than it is?",
+      "options": ["Coffee cups are not a valid unit.", "The cups grow in height and width, so area exaggerates the difference.", "Icons must always be black."],
+      "answer": 1,
+      "explanation": "Kra-America drinks 2.5 times as much coffee per employee as Vandelay. Scaling a picture 2.5 times in both directions gives it more than 6 times the area, and the eye reads area.",
+      "corrected": "Plain bars of equal width, so only length changes.",
+      "takeaway": "If you decorate, scale one dimension only, or repeat equal-sized icons. Otherwise use bars."
+    }
+  ]
+}

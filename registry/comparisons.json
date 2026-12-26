@@ -1,0 +1,229 @@
+{
+  "disclaimer": "Scores are educational judgments made with a transparent rubric. They are not universal or scientifically validated rankings of chart types. Change the question, the audience or the weights and the answer can change.",
+  "formula": "Weighted suitability score = sum over criteria of (normalized weight x rating / 5), expressed as a percentage. Weights are normalized automatically when they do not sum to 100%.",
+  "criteria": [
+    {"id": "alignment", "name": "Alignment with analytical objective", "weight": 30, "description": "Does the chart's form answer the question being asked? A chart can be beautiful and still answer a different question."},
+    {"id": "ease", "name": "Ease of interpretation", "weight": 25, "description": "How quickly and reliably this audience can read it without instruction."},
+    {"id": "precision", "name": "Precision of comparison", "weight": 20, "description": "How accurately values can be compared. Position and length on a common scale rate highest; angle, area, color and 3D depth rate lower."},
+    {"id": "density", "name": "Data density and scalability", "weight": 10, "description": "How much data it carries per unit of space, and how well it copes when categories or periods are added."},
+    {"id": "accessibility", "name": "Accessibility", "weight": 10, "description": "Does it work without color vision, in grayscale, at small sizes and with a screen reader's table alternative?"},
+    {"id": "engagement", "name": "Visual engagement", "weight": 5, "description": "Does it earn attention? Useful in a presentation, nearly irrelevant in an analytical report."}
+  ],
+  "rubric": [
+    {"score": 1, "label": "Poor fit"},
+    {"score": 2, "label": "Limited suitability"},
+    {"score": 3, "label": "Adequate suitability"},
+    {"score": 4, "label": "Strong suitability"},
+    {"score": 5, "label": "Excellent suitability"}
+  ],
+  "audiences": [
+    {"id": "executive", "name": "Executive", "description": "Wants the decision in seconds. Low tolerance for decoding legends or unfamiliar forms.", "weights": {"alignment": 30, "ease": 30, "precision": 15, "density": 5, "accessibility": 10, "engagement": 10}},
+    {"id": "analyst", "name": "Analyst", "description": "Will study the chart. Needs exact values and density, and is comfortable with complex forms.", "weights": {"alignment": 30, "ease": 15, "precision": 30, "density": 15, "accessibility": 10, "engagement": 0}},
+    {"id": "presentation", "name": "Presentation audience", "description": "A room, a slide and a few seconds per chart. Attention matters, but only after clarity.", "weights": {"alignment": 30, "ease": 25, "precision": 10, "density": 5, "accessibility": 10, "engagement": 20}}
+  ],
+  "charts": {
+    "pie": {"name": "Pie chart", "ref": "VIS-024", "shapes": ["composition", "hierarchy"], "needs": "parts that add up to one meaningful whole, at a single point in time, in no more than about six categories",
+      "advantages": ["Universally recognized as parts of a whole", "Makes a dominant share obvious", "Compact"],
+      "disadvantages": ["Angles and areas are compared poorly", "Close values are indistinguishable without labels", "Breaks down past five or six slices"],
+      "bestWhen": "the only question is roughly what share one part is of the whole, such as more than half or about a third.",
+      "limitations": "Cannot show change over time or negative values."},
+    "hbar": {"name": "Horizontal bar chart", "ref": "foundation-bar", "shapes": ["composition", "categories", "hierarchy"], "needs": "one value per category",
+      "advantages": ["Length on a common baseline is read most accurately", "Category names fit without rotation", "Scales to many categories"],
+      "disadvantages": ["Does not show the whole unless percentages are labeled", "Visually plain", "Long lists need sorting to be useful"],
+      "bestWhen": "values must be ranked or compared precisely, or there are more than six categories.",
+      "limitations": "Must start at zero. Part-to-whole is implied only by labels."},
+    "donut_dual": {"name": "Donut with dual-value labels", "ref": "VIS-028", "shapes": ["composition"], "needs": "parts of one whole, with room for two-line labels",
+      "advantages": ["Shows count and share together", "Labels remove the need to judge angles", "Center can hold the total"],
+      "disadvantages": ["Twice the label text", "Small segments need outside labels", "Still weak for close comparisons"],
+      "bestWhen": "readers need both scale and proportion, as when operations think in counts and executives in percentages.",
+      "limitations": "Rounded percentages may total 99 or 101."},
+    "donut_pct": {"name": "Donut with percentage-only labels", "ref": "VIS-029", "shapes": ["composition"], "needs": "parts of one whole",
+      "advantages": ["Clean and quick to read", "Share is stated exactly", "Works at small sizes"],
+      "disadvantages": ["Hides scale: 50% of what?", "A large percentage of a small base misleads", "Readers must calculate counts"],
+      "bestWhen": "share alone drives the decision and the total is stated nearby.",
+      "limitations": "Without the total, percentages cannot be turned back into quantities."},
+    "line": {"name": "Multi-series line chart", "ref": "foundation-line", "shapes": ["timeseries"], "needs": "values for ordered periods",
+      "advantages": ["Every series has the same baseline", "Crossovers and rates of change are precise", "Familiar to every audience"],
+      "disadvantages": ["Does not show the total", "Many series tangle", "Composition must be inferred"],
+      "bestWhen": "individual series must be compared with each other or a crossover located.",
+      "limitations": "Readers cannot see the total unless it is added as its own line."},
+    "area": {"name": "Stacked area chart", "ref": "VIS-026", "shapes": ["timeseries"], "needs": "non-negative parts of a total for ordered periods",
+      "advantages": ["Total and composition in one view", "Growing and shrinking bands stand out", "Reads as a story over time"],
+      "disadvantages": ["Only the bottom band has a flat baseline", "Upper bands are hard to compare", "Stacking order changes the impression"],
+      "bestWhen": "the total and its changing makeup both matter.",
+      "limitations": "Cannot locate crossovers between bands reliably. Not for negative values."},
+    "heatmap": {"name": "Annotated heatmap", "ref": "VIS-005", "shapes": ["matrix", "cube"], "needs": "one value for every combination of two categories",
+      "advantages": ["Patterns visible in a second", "Exact values printed in each cell", "Very compact"],
+      "disadvantages": ["Color alone is imprecise", "Shows two dimensions at a time", "Text contrast must be managed"],
+      "bestWhen": "a decision depends on exact values in specific cells.",
+      "limitations": "A third dimension needs several heatmaps or a filter."},
+    "surface": {"name": "3D surface plot", "ref": "VIS-013", "shapes": ["matrix", "cube"], "needs": "a complete grid over two ordered dimensions",
+      "advantages": ["Vivid sense of peaks and valleys", "Engaging in a live setting", "Shading shows subtle slope"],
+      "disadvantages": ["Peaks hide what is behind them", "Perspective distorts height", "Values cannot be read"],
+      "bestWhen": "the aim is a memorable first impression of overall shape, with a flat chart available for the numbers.",
+      "limitations": "Unsuitable for static print and for unordered categories."},
+    "cube": {"name": "3D intelligence cube", "ref": "VIS-014", "shapes": ["cube"], "needs": "one measure over three dimensions",
+      "advantages": ["Three two-way views in one figure", "Shows how the views relate", "High data density"],
+      "disadvantages": ["Three color scales to track", "Planes are skewed by perspective", "Slow to read"],
+      "bestWhen": "an analyst is exploring how three dimensions interact before choosing a slice.",
+      "limitations": "Colors cannot be compared between planes. Poor on small screens."},
+    "scatter": {"name": "Standard scatter plot", "ref": "foundation-scatter", "shapes": ["multivariate"], "needs": "two numeric measures per item",
+      "advantages": ["Relationship and outliers at a glance", "Position is read accurately", "No legend needed"],
+      "disadvantages": ["Only two variables", "Context behind outliers is missing", "Overplots with many points"],
+      "bestWhen": "two variables answer the question.",
+      "limitations": "Shows association, never cause."},
+    "mscatter": {"name": "Multivariate marker scatter plot", "ref": "VIS-001", "shapes": ["multivariate"], "needs": "two numeric measures plus up to four more attributes per item",
+      "advantages": ["Several attributes in one view", "Explains why outliers are outliers", "Dense"],
+      "disadvantages": ["Size, color, shape and rotation are read imprecisely", "Needs a long legend", "Overwhelms a non-specialist audience"],
+      "bestWhen": "a small set of items must be judged on several attributes together by people willing to study it.",
+      "limitations": "Past about 30 items or five encodings it stops being readable."},
+    "bar": {"name": "Standard bar chart", "ref": "foundation-bar", "shapes": ["categories"], "needs": "one value per category",
+      "advantages": ["The most accurately read chart there is", "Nothing between reader and data", "Accessible and printable"],
+      "disadvantages": ["Plain", "Can look like every other chart in the deck", "Relies on labels for emphasis"],
+      "bestWhen": "accuracy matters more than attention, which is most of the time.",
+      "limitations": "Must start at zero."},
+    "gbar": {"name": "Gradient bar chart", "ref": "VIS-002", "shapes": ["categories"], "needs": "one value per category",
+      "advantages": ["Bar length still read accurately", "A little polish for slides", "Works with a target line"],
+      "disadvantages": ["The fade adds no information", "Can soften the bar end", "May be mistaken for a color scale"],
+      "bestWhen": "a presentation needs some polish and the gradient cannot be confused with a meaning.",
+      "limitations": "The gradient must never imply good and bad zones."},
+    "bar_fx": {"name": "Enhanced bar chart with shadows and lighting", "ref": "VIS-022", "shapes": ["categories"], "needs": "one value per category",
+      "advantages": ["Strong visual presence on a slide", "Shadows lift marks off the background", "Feels finished"],
+      "disadvantages": ["Blur softens the edges readers measure by", "Extra ink that is not data", "Renders differently between formats"],
+      "bestWhen": "the chart is a keynote slide whose single message is already obvious.",
+      "limitations": "Effects must be removable, and the plain chart should be checked first."},
+    "gbars": {"name": "Grouped bar chart", "ref": "foundation-bar", "shapes": ["survey", "categories"], "needs": "several values per category",
+      "advantages": ["Each response option on a common baseline", "Exact comparison of one option across statements", "Familiar"],
+      "disadvantages": ["Thirty bars for six statements", "The balance of opinion is not visible", "Parts of a whole are lost"],
+      "bestWhen": "one response option, such as strongly disagree, must be compared exactly across statements.",
+      "limitations": "Does not show that responses sum to 100%."},
+    "likert": {"name": "Likert-scale chart", "ref": "VIS-003", "shapes": ["survey"], "needs": "ordered response categories that sum to a whole",
+      "advantages": ["Balance of opinion visible at once", "Polarized statements stand out", "Keeps the whole distribution"],
+      "disadvantages": ["Interior segments lack a common baseline", "Neutral placement is a judgment call", "Depends on a careful color pair"],
+      "bestWhen": "the story is sentiment: favorable against unfavorable, statement by statement.",
+      "limitations": "All statements must be phrased in the same direction."},
+    "drill": {"name": "Connected composition drill-down", "ref": "VIS-027", "shapes": ["hierarchy"], "needs": "a whole, plus a breakdown of one of its parts",
+      "advantages": ["Whole and detail together", "Makes the change of base visible", "Leads the eye to the cause"],
+      "disadvantages": ["Two percentage bases on one figure", "Only one part can be opened", "Needs more space"],
+      "bestWhen": "a subgroup needs explaining without losing sight of how big it is.",
+      "limitations": "Two levels only."}
+  },
+  "cases": [
+    {"id": "refills-rank", "org": "mocha-joe", "dataset": "refills", "shape": "composition", "dataShape": "six cost components of one monthly total",
+      "question": "Which refill cost is largest, and how do the others rank?",
+      "candidates": {
+        "hbar": {"executive": [5,5,5,4,5,2], "analyst": [5,5,5,4,5,2], "presentation": [5,5,4,4,5,3], "note": "Ranking is a comparison of lengths, which is what bars are for."},
+        "pie": {"executive": [2,3,2,2,3,4], "analyst": [2,3,2,2,3,3], "presentation": [2,4,2,2,3,4], "note": "The four smallest slices are within six points of each other and cannot be ranked by eye."},
+        "donut_dual": {"executive": [3,3,3,2,3,4], "analyst": [3,3,4,2,3,3], "presentation": [3,4,3,2,3,4], "note": "Labels rescue the precision, but the reader ranks by reading numbers, not by looking."},
+        "donut_pct": {"executive": [2,3,2,2,3,4], "analyst": [2,3,2,2,3,3], "presentation": [2,4,2,2,3,4], "note": "Percentages alone still leave the ranking to be worked out label by label."}
+      }},
+    {"id": "refills-share", "org": "mocha-joe", "dataset": "refills", "shape": "composition", "dataShape": "six cost components of one monthly total",
+      "question": "Is labor more than a third of the total refill cost?",
+      "candidates": {
+        "pie": {"executive": [4,5,3,2,3,4], "analyst": [4,4,3,2,3,3], "presentation": [5,5,3,2,3,4], "note": "A share of one whole against a simple fraction is the one job a pie does well."},
+        "hbar": {"executive": [3,4,5,4,5,2], "analyst": [4,4,5,4,5,2], "presentation": [3,4,4,4,5,3], "note": "Precise, but the whole is not drawn: a third of what has to come from the labels."},
+        "donut_dual": {"executive": [5,4,5,2,3,4], "analyst": [5,4,5,2,3,3], "presentation": [5,4,4,2,3,4], "note": "Shows the whole and prints the exact share and the dollars behind it."},
+        "donut_pct": {"executive": [4,5,4,2,3,4], "analyst": [4,4,4,2,3,3], "presentation": [5,5,4,2,3,4], "note": "The percentage answers the question directly."}
+      }},
+    {"id": "trade-mix", "org": "vandelay-industries", "dataset": "trade", "shape": "timeseries", "dataShape": "four revenue categories for twelve ordered months",
+      "question": "How have total revenue and its makeup changed over the year?",
+      "candidates": {
+        "area": {"executive": [5,4,3,4,4,4], "analyst": [5,4,3,4,4,3], "presentation": [5,4,3,4,4,4], "note": "The top edge is the total and the bands are the makeup: both halves of the question in one view."},
+        "line": {"executive": [3,4,5,4,4,3], "analyst": [3,5,5,4,4,2], "presentation": [3,4,4,4,4,3], "note": "Each category is precise, but the total is missing and the makeup has to be imagined."}
+      }},
+    {"id": "trade-crossover", "org": "vandelay-industries", "dataset": "trade", "shape": "timeseries", "dataShape": "four revenue categories for twelve ordered months",
+      "question": "In which month did exports overtake imports?",
+      "candidates": {
+        "line": {"executive": [5,5,5,4,4,3], "analyst": [5,5,5,4,4,2], "presentation": [5,5,4,4,4,3], "note": "Two lines on a common baseline cross exactly where one value passes the other."},
+        "area": {"executive": [2,2,2,4,4,4], "analyst": [2,3,2,4,4,3], "presentation": [2,2,2,4,4,4], "note": "Stacked bands never cross, so the crossover is invisible."}
+      }},
+    {"id": "rush-staffing", "org": "mocha-joe", "dataset": "coffee_rush", "shape": "cube", "dataShape": "orders per hour for every weekday and hour, by month",
+      "question": "In which hours do we need a second barista?",
+      "candidates": {
+        "heatmap": {"executive": [5,4,5,5,4,3], "analyst": [5,5,5,5,4,3], "presentation": [5,4,4,5,4,3], "note": "A rota needs exact numbers for specific hours, and they are printed in the cells."},
+        "surface": {"executive": [2,2,1,3,2,5], "analyst": [2,2,1,3,2,4], "presentation": [2,3,1,3,2,5], "note": "Shows that there is a peak. It cannot say whether 7 a.m. Tuesday needs a second barista."},
+        "cube": {"executive": [2,1,2,4,2,4], "analyst": [3,3,3,5,2,4], "presentation": [2,2,2,4,2,5], "note": "The floor of the cube holds the answer, skewed by perspective and surrounded by two views nobody asked for."}
+      }},
+    {"id": "rush-shape", "org": "mocha-joe", "dataset": "coffee_rush", "shape": "cube", "dataShape": "orders per hour for every weekday and hour, by month",
+      "question": "What is the overall shape of demand across the week?",
+      "candidates": {
+        "heatmap": {"executive": [4,4,5,5,4,3], "analyst": [4,5,5,5,4,3], "presentation": [4,4,4,5,4,3], "note": "Dark blocks show the shape well and the numbers are there when wanted."},
+        "surface": {"executive": [4,3,1,3,2,5], "analyst": [4,3,1,3,2,4], "presentation": [5,4,1,3,2,5], "note": "Shape is what a surface shows best: one ridge in the morning, a lower hill later."},
+        "cube": {"executive": [2,1,2,4,2,4], "analyst": [3,3,3,5,2,4], "presentation": [2,2,2,4,2,5], "note": "More than this question needs, at a cost in reading time."}
+      }},
+    {"id": "rush-dimensions", "org": "mocha-joe", "dataset": "coffee_rush", "shape": "cube", "dataShape": "orders per hour for every weekday and hour, by month",
+      "question": "How does demand vary by hour, weekday and month at once?",
+      "candidates": {
+        "heatmap": {"executive": [2,4,5,3,4,3], "analyst": [2,5,5,3,4,3], "presentation": [2,4,4,3,4,3], "note": "One heatmap shows two of the three dimensions. The third needs a filter or six small panels."},
+        "cube": {"executive": [4,2,2,5,2,4], "analyst": [5,3,3,5,2,4], "presentation": [4,2,2,5,2,5], "note": "The only single figure here that shows all three pairings of the dimensions."},
+        "surface": {"executive": [2,2,1,2,2,5], "analyst": [2,2,1,2,2,4], "presentation": [2,3,1,2,2,5], "note": "Two dimensions, no exact values and no view of the months."}
+      }},
+    {"id": "portfolio-fund", "org": "kra-america", "dataset": "innovation_portfolio", "shape": "multivariate", "dataShape": "twelve projects with seven attributes each",
+      "question": "Which projects offer the most value for the least complexity?",
+      "candidates": {
+        "scatter": {"executive": [5,5,4,4,4,3], "analyst": [5,5,4,4,4,2], "presentation": [5,5,4,4,4,3], "note": "The question names two variables. Two axes answer it."},
+        "mscatter": {"executive": [4,2,3,5,2,4], "analyst": [4,4,3,5,3,4], "presentation": [4,2,3,5,2,4], "note": "The answer is in there, behind three encodings the question did not ask for."}
+      }},
+    {"id": "portfolio-context", "org": "kra-america", "dataset": "innovation_portfolio", "shape": "multivariate", "dataShape": "twelve projects with seven attributes each",
+      "question": "Which high-value projects are also costly, risky or behind schedule?",
+      "candidates": {
+        "scatter": {"executive": [2,5,4,3,4,3], "analyst": [2,5,4,3,4,2], "presentation": [2,5,4,3,4,3], "note": "Easy to read, but cost, risk and schedule are not on it."},
+        "mscatter": {"executive": [5,2,3,5,2,4], "analyst": [5,4,3,5,3,4], "presentation": [5,3,3,5,2,4], "note": "Everything the question asks about is encoded. Whether the audience can decode it is the open issue."}
+      }},
+    {"id": "scorecard", "org": "latte-larry", "dataset": "ll_scorecard", "shape": "categories", "dataShape": "five KPIs, each expressed as a percentage of its target",
+      "question": "Which KPIs are below target?",
+      "candidates": {
+        "bar": {"executive": [5,5,5,4,5,2], "analyst": [5,5,5,4,5,2], "presentation": [5,5,5,4,5,2], "note": "Bars against a target line: nothing to decode."},
+        "gbar": {"executive": [5,5,4,4,4,4], "analyst": [5,4,4,4,4,3], "presentation": [5,5,4,4,4,4], "note": "The same reading with a fade that slightly softens each bar end."},
+        "bar_fx": {"executive": [4,4,3,4,3,4], "analyst": [4,3,3,4,3,3], "presentation": [5,4,3,4,3,5], "note": "Shadows and highlights blur exactly the edge that is compared with the target line."}
+      }},
+    {"id": "survey", "org": "latte-larry", "dataset": "survey", "shape": "survey", "dataShape": "six statements with five ordered responses that sum to 100%",
+      "question": "Where is customer sentiment favorable, unfavorable or split?",
+      "candidates": {
+        "likert": {"executive": [5,4,4,5,3,4], "analyst": [5,5,4,5,3,4], "presentation": [5,4,4,5,3,4], "note": "Which side of the center line is longer is the answer, for every statement at once."},
+        "gbars": {"executive": [3,3,4,2,4,2], "analyst": [3,3,5,2,4,2], "presentation": [3,2,4,2,4,2], "note": "Thirty separate bars. Each is precise; the balance of opinion has to be added up in the head."}
+      }},
+    {"id": "exceptions-cause", "org": "chemical-bank", "dataset": "complaints", "shape": "hierarchy", "dataShape": "10,000 requests split into resolved and exceptions, with exceptions split into four causes",
+      "question": "What is driving exceptions, and how large is that problem overall?",
+      "candidates": {
+        "drill": {"executive": [5,4,4,4,3,4], "analyst": [5,4,4,4,3,4], "presentation": [5,4,4,4,3,5], "note": "Both halves of the question, with the link between the two bases drawn on the chart."},
+        "pie": {"executive": [2,4,2,2,3,3], "analyst": [2,4,2,2,3,3], "presentation": [2,4,2,2,3,4], "note": "A pie of exception causes makes data issues look like 40% of the bank's problem. It is 6%."},
+        "hbar": {"executive": [3,5,5,4,5,2], "analyst": [3,5,5,4,5,2], "presentation": [3,5,4,4,5,2], "note": "Ranks the causes precisely but drops the context unless both percentages are labeled."}
+      }},
+    {"id": "channel-labels", "org": "chemical-bank", "dataset": "transactions_by_channel", "shape": "composition", "dataShape": "100,000 transactions across five channels",
+      "question": "How many transactions does each channel handle, and what share is that?",
+      "candidates": {
+        "donut_dual": {"executive": [5,4,5,3,3,4], "analyst": [5,4,5,3,3,3], "presentation": [5,4,4,3,3,4], "note": "The question asks for two numbers per channel, and both are printed."},
+        "donut_pct": {"executive": [3,5,3,3,3,4], "analyst": [3,4,2,3,3,3], "presentation": [3,5,3,3,3,4], "note": "Answers half the question. The counts must be calculated."},
+        "hbar": {"executive": [4,5,5,4,5,2], "analyst": [5,5,5,4,5,2], "presentation": [4,5,4,4,5,2], "note": "Bars labeled with count and share answer it most precisely, without drawing the whole."}
+      }},
+    {"id": "baristas-fx", "org": "mocha-joe", "dataset": "baristas", "shape": "categories", "dataShape": "drinks per hour for six baristas",
+      "question": "Which barista serves the most drinks per hour?",
+      "candidates": {
+        "bar": {"executive": [5,5,5,4,5,2], "analyst": [5,5,5,4,5,2], "presentation": [5,5,5,4,5,2], "note": "Six bars, sorted. The answer is the top one."},
+        "bar_fx": {"executive": [5,4,4,4,3,4], "analyst": [5,4,3,4,3,3], "presentation": [5,5,4,4,3,5], "note": "The message survives the effects because the gaps between bars are large."},
+        "gbar": {"executive": [5,5,4,4,4,4], "analyst": [5,4,4,4,4,3], "presentation": [5,5,4,4,4,4], "note": "A restrained middle ground."}
+      }}
+  ],
+  "presets": [
+    {"title": "Pie chart vs. horizontal bar chart", "case": "refills-rank", "a": "pie", "b": "hbar"},
+    {"title": "Line chart vs. stacked area chart", "case": "trade-mix", "a": "line", "b": "area"},
+    {"title": "Heatmap vs. 3D surface plot", "case": "rush-staffing", "a": "heatmap", "b": "surface"},
+    {"title": "Annotated heatmap vs. 3D intelligence cube", "case": "rush-dimensions", "a": "heatmap", "b": "cube"},
+    {"title": "Standard scatter vs. multivariate marker scatter", "case": "portfolio-context", "a": "scatter", "b": "mscatter"},
+    {"title": "Standard bar chart vs. gradient bar chart", "case": "scorecard", "a": "bar", "b": "gbar"},
+    {"title": "Grouped bar chart vs. Likert-scale chart", "case": "survey", "a": "gbars", "b": "likert"},
+    {"title": "Pie chart vs. connected composition drill-down", "case": "exceptions-cause", "a": "pie", "b": "drill"},
+    {"title": "Dual-value labels vs. percentage-only labels", "case": "channel-labels", "a": "donut_dual", "b": "donut_pct"},
+    {"title": "Standard chart vs. enhanced chart with shadows and lighting", "case": "baristas-fx", "a": "bar", "b": "bar_fx"}
+  ],
+  "incompatibility": {
+    "composition": "This dataset is a single total split into parts at one point in time.",
+    "categories": "This dataset is one value for each of a few unordered categories.",
+    "timeseries": "This dataset is several series measured over ordered months.",
+    "cube": "This dataset is one measure over three dimensions: hour, weekday and month.",
+    "multivariate": "This dataset is a list of items with several attributes each.",
+    "survey": "This dataset is survey responses on an ordered five-point scale.",
+    "hierarchy": "This dataset is a whole with a second-level breakdown of one of its parts."
+  }
+}

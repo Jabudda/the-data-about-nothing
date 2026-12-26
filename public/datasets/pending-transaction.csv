@@ -1,0 +1,9 @@
+Stage,Type,Start (hours),End (hours)
+Request submitted,Work,0.0,0.2
+Automated screening,Work,0.2,0.5
+Queue for manual review,Waiting,0.5,26.5
+Manual review,Work,26.5,27.3
+Awaiting second signature,Waiting,27.3,51.3
+Second signature,Work,51.3,51.5
+Waiting for the nightly batch,Waiting,51.5,67.5
+Settlement and posting,Work,67.5,68.0

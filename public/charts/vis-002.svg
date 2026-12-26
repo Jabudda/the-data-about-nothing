@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="331.2pt" viewBox="0 0 648 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>The Data About Nothing VIS-002 (synthetic data)</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The Data About Nothing VIS-002 (synthetic data)</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 331.2 
+L 648 331.2 
+L 648 0 
+L 0 0 
+z
+" style="fill: #1d2128"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 174.96 278.208 
+L 628.56 278.208 
+L 628.56 39.744 
+L 174.96 39.744 
+z
+" style="fill: #1d2128"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 174.96 278.208 
+L 174.96 39.744 
+" clip-path="url(#pa8f6fa1b5e)" style="fill: none; stroke: #2f3540; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m2624714a36" d="M 0 0 
+L 0 3.5 
+" style="stroke: #a7adb8; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m2624714a36" x="174.96" y="278.208" style="fill: #a7adb8; stroke: #a7adb8; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="fill: #a7adb8; font: 9px 'DejaVu Sans'; text-anchor: middle" x="174.96" y="292.046594" transform="rotate(-0 174.96 292.046594)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 249.320656 278.208 
+L 249.320656 39.744 
+" clip-path="url(#pa8f6fa1b5e)" style="fill: none; stroke: #2f3540; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m2624714a36" x="249.320656" y="278.208" style="fill: #a7adb8; stroke: #a7adb8; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="fill: #a7adb8; font: 9px 'DejaVu Sans'; text-anchor: middle" x="249.320656" y="292.046594" transform="rotate(-0 249.320656 292.046594)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 323.681311 278.208 
+L 323.681311 39.744 
+" clip-path="url(#pa8f6fa1b5e)" style="fill: none; stroke: #2f3540; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m2624714a36" x="323.681311" y="278.208" style="fill: #a7adb8; stroke: #a7adb8; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="fill: #a7adb8; font: 9px 'DejaVu Sans'; text-anchor: middle" x="323.681311" y="292.046594" transform="rotate(-0 323.681311 292.046594)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 398.041967 278.208 
+L 398.041967 39.744 
+" clip-path="url(#pa8f6fa1b5e)" style="fill: none; stroke: #2f3540; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m2624714a36" x="398.041967" y="278.208" style="fill: #a7adb8; stroke: #a7adb8; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="fill: #a7adb8; font: 9px 'DejaVu Sans'; text-anchor: middle" x="398.041967" y="292.046594" transform="rotate(-0 398.041967 292.046594)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 472.402623 278.208 
+L 472.402623 39.744 
+" clip-path="url(#pa8f6fa1b5e)" style="fill: none; stroke: #2f3540; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m2624714a36" x="472.402623" y="278.208" style="fill: #a7adb8; stroke: #a7adb8; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="fill: #a7adb8; font: 9px 'DejaVu Sans'; text-anchor: middle" x="472.402623" y="292.046594" transform="rotate(-0 472.402623 292.046594)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 546.763279 278.208 
+L 546.763279 39.744 
+" clip-path="url(#pa8f6fa1b5e)" style="fill: none; stroke: #2f3540; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m2624714a36" x="546.763279" y="278.208" style="fill: #a7adb8; stroke: #a7adb8; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="fill: #a7adb8; font: 9px 'DejaVu Sans'; text-anchor: middle" x="546.763279" y="292.046594" transform="rotate(-0 546.763279 292.046594)">100</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 621.123934 278.208 
+L 621.123934 39.744 
+" clip-path="url(#pa8f6fa1b5e)" style="fill: none; stroke: #2f3540; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m2624714a36" x="621.123934" y="278.208" style="fill: #a7adb8; stroke: #a7adb8; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="fill: #a7adb8; font: 9px 'DejaVu Sans'; text-anchor: middle" x="621.123934" y="292.046594" transform="rotate(-0 621.123934 292.046594)">120</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="fill: #a7adb8; font: 10px 'DejaVu Sans'; text-anchor: middle" x="401.76" y="305.51675" transform="rotate(-0 401.76 305.51675)">Attainment: actual as a percentage of target (inverted where lower is better)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g clip-path="url(#pa8f6fa1b5e)">
+    <image xlink:href="data:image/png;base64,
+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" id="imageabbcc12044" transform="scale(1 -1) translate(0 -193.05)" x="175" y="-64.15" width="400.95" height="193.05"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 174.96 278.208 
+L 628.56 278.208 
+" style="fill: none; stroke: #4a515e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <text style="fill: #f3eee2; font: 700 10px 'DejaVu Sans'; text-anchor: start" x="407.337049" y="248.74251" transform="rotate(-0 407.337049 248.74251)">61%</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #f3eee2; font: 10px 'DejaVu Sans'; text-anchor: end" x="167.523934" y="249.60184" transform="rotate(-0 167.523934 249.60184)">Average wait time</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #a7adb8; font: 8px 'DejaVu Sans'; text-anchor: end" x="167.523934" y="262.369576" transform="rotate(-0 167.523934 262.369576)">8.2 min vs target 5 min</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #f3eee2; font: 700 10px 'DejaVu Sans'; text-anchor: start" x="485.787541" y="205.776024" transform="rotate(-0 485.787541 205.776024)">82%</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #f3eee2; font: 10px 'DejaVu Sans'; text-anchor: end" x="167.523934" y="206.635353" transform="rotate(-0 167.523934 206.635353)">Drinks per labor hour</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #a7adb8; font: 8px 'DejaVu Sans'; text-anchor: end" x="167.523934" y="219.403089" transform="rotate(-0 167.523934 219.403089)">11.5 drinks vs target 14 drinks</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #f3eee2; font: 700 10px 'DejaVu Sans'; text-anchor: start" x="512.185574" y="162.809537" transform="rotate(-0 512.185574 162.809537)">89%</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #f3eee2; font: 10px 'DejaVu Sans'; text-anchor: end" x="167.523934" y="163.668867" transform="rotate(-0 167.523934 163.668867)">Customer retention</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #a7adb8; font: 8px 'DejaVu Sans'; text-anchor: end" x="167.523934" y="176.436603" transform="rotate(-0 167.523934 176.436603)">58% vs target 65%</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #f3eee2; font: 700 10px 'DejaVu Sans'; text-anchor: start" x="548.250492" y="119.843051" transform="rotate(-0 548.250492 119.843051)">99%</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #f3eee2; font: 10px 'DejaVu Sans'; text-anchor: end" x="167.523934" y="120.70238" transform="rotate(-0 167.523934 120.70238)">Customer satisfaction</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #a7adb8; font: 8px 'DejaVu Sans'; text-anchor: end" x="167.523934" y="133.470116" transform="rotate(-0 167.523934 133.470116)">94% vs target 95%</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #f3eee2; font: 700 10px 'DejaVu Sans'; text-anchor: start" x="581.340984" y="76.876564" transform="rotate(-0 581.340984 76.876564)">108%</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #f3eee2; font: 10px 'DejaVu Sans'; text-anchor: end" x="167.523934" y="77.735894" transform="rotate(-0 167.523934 77.735894)">Policy compliance</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #a7adb8; font: 8px 'DejaVu Sans'; text-anchor: end" x="167.523934" y="90.50363" transform="rotate(-0 167.523934 90.50363)">97% vs target 90%</text>
+   </g>
+   <g id="line2d_15">
+    <path d="M 546.763279 278.208 
+L 546.763279 39.744 
+" clip-path="url(#pa8f6fa1b5e)" style="fill: none; stroke-dasharray: 9,6; stroke-dashoffset: 0; stroke: #a7adb8; stroke-width: 1.5"/>
+   </g>
+   <g id="text_24">
+    <text style="fill: #a7adb8; font: 9px 'DejaVu Sans'; text-anchor: start" x="551.224918" y="275.105794" transform="rotate(-0 551.224918 275.105794)">Target = 100%</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #f3eee2; font: 700 13px 'DejaVu Sans'; text-anchor: start" x="174.96" y="27.744" transform="rotate(-0 174.96 27.744)">Four KPIs are near target. Wait time reaches 61% of it.</text>
+   </g>
+  </g>
+  <g id="text_26">
+   <text style="fill: #a7adb8; opacity: 0.9; font: 7px 'DejaVu Sans'; text-anchor: end" x="644.76" y="327.094619" transform="rotate(-0 644.76 327.094619)">VIS-002 · Synthetic data · The Data About Nothing</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa8f6fa1b5e">
+   <rect x="174.96" y="39.744" width="453.6" height="238.464"/>
+  </clipPath>
+ </defs>
+</svg>

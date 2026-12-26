@@ -1,0 +1,18 @@
+{
+  "name": "The Data About Nothing",
+  "tagline": "Data is everywhere. Presenting it properly is everything.",
+  "closing": "Because even nothing deserves a properly labeled chart.",
+  "philosophy": "Data → Insight → Action → Impact",
+  "url": "https://jabudda.github.io/the-data-about-nothing/",
+  "repository": "https://github.com/Jabudda/the-data-about-nothing",
+  "base": "/the-data-about-nothing/",
+  "disclaimer": "An unofficial educational project. Every organization, person, scenario and number on this site is fictional and synthetic. It is not affiliated with, endorsed by or connected to any television program, network, bank or business, and nothing here is real business information.",
+  "workbook": "downloads/The_Data_About_Nothing_Visualization_Guide.xlsx",
+  "guidingQuestions": [
+    "What business question are we trying to answer?",
+    "What does the data reveal?",
+    "Why is this visualization appropriate?",
+    "Could another visualization communicate the information better?",
+    "What decision or action could result?"
+  ]
+}
