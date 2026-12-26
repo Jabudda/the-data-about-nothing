@@ -2,7 +2,9 @@
 
 **Data is everywhere. Presenting it properly is everything.**
 
-An interactive learning site about choosing and presenting charts, taught through five fictional businesses and their analytical mistakes. It is built to be served by GitHub Pages.
+An interactive learning site about choosing and presenting charts, taught through five fictional businesses and their analytical mistakes.
+
+**Live site: https://jabudda.github.io/the-data-about-nothing/**
 
 > **Unofficial educational project. All data is synthetic.** Every organization, person, scenario and number here is fictional. The site is not affiliated with, endorsed by or connected to any television program, network, bank or business, and nothing in it is real business information.
 
@@ -158,6 +160,7 @@ If the repository or account name differs, update `url` and `repository` in `reg
 | Every Python example renders PNG, SVG and PDF, plus GIFs for the animations | `tests/test_python.py` (`Examples`) |
 | Workbook: 14 sheets, 31 images, native charts, working formulas, protection | `tests/test_python.py` (`Workbook`), and opened in Microsoft Excel, where changing a weight recalculated the scores |
 | External links | `python/check_links.py` |
+| Deployment | The GitHub Actions workflow built, tested and deployed the site; the live pages, icons, charts, datasets and workbook were then requested and returned successfully |
 | Layout | All 67 routes checked at desktop, tablet (768px) and phone (375px) widths, with no errors and no horizontal overflow |
 
 ## Known limitations
@@ -168,7 +171,6 @@ If the repository or account name differs, update `url` and `repository` in `reg
 - The SVG post-processing example needs a viewer that supports SVG filters. Its PNG and PDF show the chart without the filter.
 - Comparison ratings are educational judgments, not research findings.
 - The JavaScript bundle is a single file of about 820 KB (250 KB compressed), because all content ships with the site.
-- The GitHub Actions workflow has not been run yet: it runs for the first time when the repository is pushed.
 
 ## Credits and licenses
 
